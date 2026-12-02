@@ -95,7 +95,7 @@ Trakt 官网首页的剧集继续观看列表依赖整剧的已观看进度（Up
 先检查该账号（包括管理员本人）在 **用户与权限** 中是否已分配开启 **允许 Trakt 订阅** 的权限模板，并确认个人中心 Trakt 状态为 **已绑定**。
 
 ::: info 非背书声明
-OSM uses Trakt but is not endorsed or certified by Trakt.
+OneStopMedia (OSM) uses Trakt but is not endorsed or certified by Trakt.
 :::
 
-相关：[播放中心](/zh/guide/playback) · [订阅中心](/zh/guide/subscribe-assistant) · [用户与权限](/zh/guide/user-management) · [任务中心](/zh/guide/scheduler)。
+相关：[隐私政策](/privacy/) · [播放中心](/zh/guide/playback) · [订阅中心](/zh/guide/subscribe-assistant) · [用户与权限](/zh/guide/user-management) · [任务中心](/zh/guide/scheduler)。
