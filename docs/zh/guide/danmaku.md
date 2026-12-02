@@ -1,5 +1,5 @@
 ---
-description: 开启内置弹幕平台或自定义弹弹兼容 API，在 Web 和 TV 中调整弹幕显示。
+description: 在 OSM 中开启内置弹幕平台或自定义弹弹兼容 API，在 Web 和 TV 中调整弹幕显示。
 ---
 
 # 弹幕
@@ -20,7 +20,7 @@ description: 开启内置弹幕平台或自定义弹弹兼容 API，在 Web 和 
 | 来源 | 怎么配置 |
 | --- | --- |
 | 内置弹幕 | 按需选择 B站、腾讯、爱奇艺、优酷、芒果等平台 |
-| 自定义 API | 填写可由 ETKN 服务器访问的 HTTP(S) 弹弹兼容 API 根地址，支持路径前缀 |
+| 自定义 API | 填写可由 OSM 服务器访问的 HTTP(S) 弹弹兼容 API 根地址，支持路径前缀 |
 
 可接入使用兼容接口的自建服务，例如御坂。填写地址时以所部署服务的 API 根路径为准，不要直接粘贴某部影片的播放页。地址保存在服务端，由服务端访问。
 
@@ -36,4 +36,4 @@ Web/TV 播放器中打开 **弹幕**，按客户端提供的选项调整开关�
 
 弹幕失败或没有匹配结果不影响视频播放。关闭服务会取消获取并释放相关连接与缓存。
 
-相关：[网页客户端](/zh/guide/web-client) · [TV 客户端](/zh/guide/tv-client) · [元数据纠错](/zh/guide/organize-records)。
+相关：[网页客户端](/zh/guide/web-client) · [Android TV 客户端](/zh/guide/tv-client) · [元数据纠错](/zh/guide/organize-records)。

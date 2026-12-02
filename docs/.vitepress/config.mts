@@ -1,8 +1,8 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
-  title: 'ETKN 文档',
-  description: '从资源获取、自动整理到网页与电视播放，搭建你的私人媒体库。',
+  title: 'OSM 文档',
+  description: 'OneStop Media（OSM）· 从收片到观影，一站式家庭影院。',
   lang: 'zh-CN',
   base: '/emby-toolkit/',
   appearance: 'dark',
@@ -13,10 +13,10 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#101116' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:locale', content: 'zh_CN' }],
-    ['meta', { property: 'og:site_name', content: 'ETKN 文档' }]
+    ['meta', { property: 'og:site_name', content: 'OneStop Media（OSM）文档' }]
   ],
   themeConfig: {
-    siteTitle: 'ETKN',
+    siteTitle: 'OneStop Media',
     logo: '/logo.svg',
     nav: [
       { text: '首页', link: '/zh/' },
@@ -27,25 +27,26 @@ export default defineConfig({
     ],
     sidebar: {
       '/zh/': [
-        { text: '认识 ETKN', items: [
+        { text: '认识 OSM', items: [
           { text: '全部教程', link: '/zh/guide/' },
           { text: '项目概览', link: '/zh/introduction/what-is' },
           { text: '功能一览', link: '/zh/introduction/features' }
         ] },
         { text: '01 · 开始使用', items: [
           { text: '快速开始', link: '/zh/guide/quick-start' },
-          { text: 'Docker 部署', link: '/zh/guide/docker' },
+          { text: 'Docker 部署与升级', link: '/zh/guide/docker' },
           { text: '首次配置', link: '/zh/guide/first-run' },
           { text: '配置项总览', link: '/zh/guide/config' }
         ] },
         { text: '02 · 观看与聆听', items: [
           { text: '网页客户端', link: '/zh/guide/web-client' },
-          { text: 'ETKN TV', link: '/zh/guide/tv-client' },
-          { text: '音乐库与歌单', link: '/zh/guide/music' },
+          { text: 'Android TV 客户端', link: '/zh/guide/tv-client' },
+          { text: '音乐库、歌单与 MV', link: '/zh/guide/music' },
           { text: '内网缓存与转码', link: '/zh/guide/playback-cache' },
           { text: '字幕与 AI 翻译', link: '/zh/guide/subtitles' },
           { text: '弹幕', link: '/zh/guide/danmaku' },
-          { text: '播放记录与统计', link: '/zh/guide/playback' }
+          { text: '播放记录与统计', link: '/zh/guide/playback' },
+          { text: 'Trakt 同步与推荐', link: '/zh/guide/trakt' }
         ] },
         { text: '03 · 资源与订阅', collapsed: false, items: [
           { text: '共享资源中心', link: '/zh/guide/shared-resource' },
@@ -73,7 +74,7 @@ export default defineConfig({
         { text: '需要帮助？', items: [{ text: '常见问题与故障排查', link: '/zh/faq/troubleshooting' }] }
       ]
     },
-    footer: { message: 'ETKN · 让媒体库回到观看本身', copyright: '© 2026 ETKN · 用户文档' },
+    footer: { message: 'OneStop Media（OSM）· 从收片到观影，一站式家庭影院', copyright: '© 2026 OneStop Media · 用户文档' },
     search: {
       provider: 'local',
       options: { translations: {

@@ -1,5 +1,5 @@
 ---
-description: 设置字幕优先级、使用 AI 文本翻译与简繁转换，了解完整外挂字幕保存和中心复用。
+description: 设置 OSM 字幕优先级、使用 AI 文本翻译与简繁转换，了解完整外挂字幕保存和中心复用。
 ---
 
 # 字幕与 AI 翻译
@@ -59,4 +59,4 @@ description: 设置字幕优先级、使用 AI 文本翻译与简繁转换，了
 4. AI 连接、模型和额度是否可用。
 5. 需要保存完整外挂时，视频/STRM 目录是否可写。
 
-相关：[内网缓存与转码](/zh/guide/playback-cache) · [ETKN TV](/zh/guide/tv-client)。
+相关：[内网缓存与转码](/zh/guide/playback-cache) · [Android TV 客户端](/zh/guide/tv-client)。

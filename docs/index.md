@@ -1,5 +1,5 @@
 ---
-title: ETKN 文档
+title: OneStop Media（OSM）文档
 ---
 
 <script setup>
