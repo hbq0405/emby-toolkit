@@ -51,7 +51,7 @@ const highlights = [
     <section class="home-section flow-section" aria-labelledby="flow-title">
       <div><p class="eyebrow">从收片到观影</p><h2 id="flow-title">一条流程，<br />让片库持续生长。</h2><p>先跑通第一部影片，<br />再按自己的习惯开启自动化与 Trakt。</p></div>
       <ol class="home-flow">
-        <li><span>01</span><div><h3>找到想看的</h3><p>共享池、频道、MoviePilot、re0、Trakt 推荐或手动链接。</p><a :href="withBase(guideLink('shared-resource'))">了解资源获取 →</a></div></li>
+        <li><span>01</span><div><h3>找到想看的</h3><p>内置 PT、共享池、频道、re0、Trakt 推荐或手动链接。</p><a :href="withBase(guideLink('pt'))">配置内置 PT →</a></div></li>
         <li><span>02</span><div><h3>整理成自己的片库</h3><p>识别、归类、生成 STRM，补齐元数据、预览图与媒体信息。</p><a :href="withBase(guideLink('p115'))">了解整理入库 →</a></div></li>
         <li><span>03</span><div><h3>换个屏幕，接着看</h3><p>网页与 TV 浏览媒体库，按账号记录进度并同步至 Trakt。</p><a :href="withBase(guideLink('web-client'))">了解多端播放 →</a></div></li>
       </ol>

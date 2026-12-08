@@ -17,7 +17,8 @@ export const categories = [
   ] },
   { title: '资源与订阅', note: '找到想看，持续追更', items: [
     ['共享资源中心', 'shared-resource', '秒传 转存 一致版 共享池 定向推送 贡献点 音乐 MV'],
-    ['订阅中心', 'subscribe-assistant', '榜单 需求 来源 MoviePilot MP Trakt 推荐'],
+    ['内置 PT 资源', 'pt', 'PT CookieCloud RSS qBittorrent Transmission 下载器 入库 辅种 IYUU 养站 路径映射 MoviePilot MP 迁移'],
+    ['订阅中心', 'subscribe-assistant', '榜单 需求 来源 订阅助手 洗版 超时 Trakt 推荐'],
     ['智能追剧', 'watchlist', '缺集 完结 片头 片尾'],
     ['演员订阅', 'actor-subscriptions', '人物 参演 作品'],
     ['115 网盘与整理', 'p115', '授权 Cookie OpenAPI STRM 分享入库'],
@@ -33,7 +34,7 @@ export const categories = [
     ['Web 控制台', 'web-ui', '后台 菜单 管理 个人中心'],
     ['任务与调度', 'scheduler', '日志 CRON 定时 重试 智能排查 Trakt'],
     ['实时监控', 'monitor', '目录 扫描 自动'],
-    ['事件与 Webhook', 'webhook', 'MoviePilot 通知 事件'],
+    ['媒体事件与下载巡检', 'webhook', '媒体事件 Webhook 下载 巡检 MP 下线'],
     ['外部服务集成', 'integrations', 'Telegram TG Bot re0 TMDb AI Trakt'],
     ['用户与权限', 'user-management', '邀请 模板 账号 个人 偏好 管理员模板 Trakt'],
     ['外部反向代理', 'reverse-proxy', 'Nginx HTTPS 域名 公网']
@@ -43,7 +44,7 @@ export const categories = [
 export const journeys = [
   { number: '01', title: '第一次使用 / 升级', text: '全新部署 OSM，或从 ETKN 平滑切换镜像并保留数据。', link: 'quick-start', label: '从这里开始' },
   { number: '02', title: '我想直接看片听歌', text: '在浏览器或电视打开片库、欣赏音乐与 MV，并同步 Trakt。', link: 'web-client', label: '选择播放方式' },
-  { number: '03', title: '让片库自动更新', text: '接入共享池、订阅追更与 Trakt 推荐，再交给任务中心。', link: 'subscribe-assistant', label: '配置自动追更' },
+  { number: '03', title: '让片库自动更新', text: '接入内置 PT、共享池、订阅追更与 Trakt 推荐，再交给任务中心。', link: 'subscribe-assistant', label: '配置自动追更' },
   { number: '04', title: '我遇到了问题', text: '连接、升级、入库、播放或 Trakt 同步，按现象逐步排查。', link: '../faq/troubleshooting', label: '查看排查指南' }
 ]
 

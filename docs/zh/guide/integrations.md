@@ -36,11 +36,11 @@ Telegram Bot 分为通知和管理员交互两部分：
 
 频道监听使用 Telegram 用户会话登录，按频道白名单、关键词或正则筛选消息并执行转存策略；它与上面的 Bot 通知/管理员菜单是两套独立链路。频道监听在 **资源中心 → 频道监听** 中配置，并把会话文件保存在配置目录。
 
-## MoviePilot
+## PT 站点与下载器
 
-MoviePilot 用于搜索、下载和订阅协作。OSM 可以接收 MoviePilot 的订阅、下载和转移完成事件，也可以接管暂存文件的后续整理。转移完成不等于 OSM 已入库，最终结果以任务中心和整理记录为准。
+PT 搜索、RSS、订阅匹配、下载巡检和入库由 OSM 内置引擎负责；外部下载器支持 qBittorrent 与 Transmission。站点可手动配置，或通过内置 CookieCloud 同步登录信息。详见 [内置 PT 资源](/zh/guide/pt)。
 
-MoviePilot Webhook 地址在其配置页显示，当前入口是 OSM 的 `/webhook`。
+外部 MoviePilot 集成已移除，原配置页、连接测试和 `POST /webhook` 均已下线。升级后请停用旧 MP 回调，并在 PT 资源页核对站点、下载器和路径映射。
 
 ## 115 网盘与共享池
 

@@ -1,6 +1,6 @@
 # 功能一览
 
-按 2026 年 12 月 2 日的 OneStop Media（OSM）实现梳理。先按目标进入教程，再根据安装版本、账号权限和权益启用所需功能。
+按 2026 年 12 月 8 日的 OneStop Media（OSM）实现梳理。先按目标进入教程，再根据安装版本、账号权限和权益启用所需功能。
 
 ## 观看与聆听
 
@@ -23,6 +23,7 @@
 | 115 网盘 | OpenAPI/Cookie 授权（含自动刷新）、目录、整理与 STRM | [115 网盘](/zh/guide/p115) |
 | 共享资源 | 影视/音乐/MV 共享池、秒传、分享转存、完整一致季、定向推送与贡献点 | [共享资源](/zh/guide/shared-resource) |
 | 分享入库 | 用有效分享直接生成对应入库版本 | [增强功能](/zh/guide/enhancements#分享入库) |
+| 内置 PT | 站点搜索、CookieCloud、RSS、流预检、四种入库方式、保种清理与自动辅种 | [内置 PT 资源](/zh/guide/pt) |
 | 统一订阅 | 汇总追剧、演员、合集、探索与 Trakt 推荐需求，按来源尝试资源 | [订阅中心](/zh/guide/subscribe-assistant) |
 | 持续追更 | 追剧、缺集和片头片尾维护 | [智能追剧](/zh/guide/watchlist) |
 | 演员与合集 | 关注参演作品、补齐 TMDb 合集成员 | [演员订阅](/zh/guide/actor-subscriptions) |
@@ -35,7 +36,7 @@
 - [任务中心](/zh/guide/scheduler)：当前/历史任务、自动任务链、CRON、重试、Trakt 推荐任务与只读智能排查。
 - [整理记录](/zh/guide/organize-records)：核对文件结果，纠错、重组与查看事件。
 - [用户与权限](/zh/guide/user-management)：模板（支持管理员自身分配）、邀请、Trakt 订阅权限、媒体可见范围和个人偏好。
-- [外部集成](/zh/guide/integrations)：TMDb、Fanart、Bangumi、AI、Trakt、Telegram 与 MoviePilot。
+- [外部集成](/zh/guide/integrations)：TMDb、Fanart、Bangumi、AI、Trakt、Telegram；PT 站点与下载器由内置引擎管理。
 
 ## 使用前先确认
 

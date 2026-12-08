@@ -41,7 +41,7 @@ services:
       db:
         condition: service_healthy
     healthcheck:
-      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5257/api/health', timeout=3)"]
+      test: ["CMD", "curl", "-fsS", "--max-time", "3", "http://127.0.0.1:5257/api/health"]
       interval: 30s
       timeout: 10s
       retries: 5
@@ -85,6 +85,12 @@ OSM 完全兼容 ETKN 的数据库结构、`/config` 配置卷和旧 Compose 环
 - `OSM_*` 环境变量与旧版 `ETKN_*` / `CONTAINER_NAME` / `DOCKER_IMAGE_NAME` 同时存在时，以 `OSM_*` 优先。
 :::
 
+### 内置 PT 与新版镜像
+
+当前镜像已移除 Python 运行环境，旧 Compose 中依赖 `python` 的健康检查需改为上方 `curl` 示例。外部 MP 集成也已移除，请按 [内置 PT 教程](/zh/guide/pt) 配置站点与下载器；使用本地下载文件时，另将下载目录挂载到 OSM。
+
+集成凭据会加密保存。默认密钥在 `/config/.credential.key`，请把数据库与配置卷一起备份和恢复；若自定义 `OSM_CREDENTIAL_KEY`，也应妥善保留该密钥。
+
 ## 启动和登录
 
 ```bash
@@ -101,7 +107,7 @@ docker compose logs --tail=100 osm
 
 | 容器位置 | 用途 |
 | --- | --- |
-| `/config` | 授权辅助文件、用户头像、图片、Telegram 会话及运行数据；默认播放缓存在其子目录 |
+| `/config` | 授权辅助文件、凭据加密密钥 `.credential.key`、用户头像、图片、Telegram 会话及运行数据；默认播放缓存在其子目录 |
 | `/strm` | 示例媒体主目录，保存生成的 STRM、外挂字幕等内容 |
 | PostgreSQL 数据卷 | 保存用户、配置、媒体、任务、订阅、Trakt 状态与整理记录 |
 | 自选本地媒体挂载 | 已有视频、家庭视频、音乐与 MV；设置中使用容器内路径 |

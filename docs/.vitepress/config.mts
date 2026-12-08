@@ -50,6 +50,7 @@ export default defineConfig({
         ] },
         { text: '03 · 资源与订阅', collapsed: false, items: [
           { text: '共享资源中心', link: '/zh/guide/shared-resource' },
+          { text: '内置 PT 资源', link: '/zh/guide/pt' },
           { text: '订阅中心', link: '/zh/guide/subscribe-assistant' },
           { text: '智能追剧', link: '/zh/guide/watchlist' },
           { text: '演员订阅', link: '/zh/guide/actor-subscriptions' },
@@ -66,7 +67,7 @@ export default defineConfig({
           { text: 'Web 控制台', link: '/zh/guide/web-ui' },
           { text: '任务与调度', link: '/zh/guide/scheduler' },
           { text: '实时监控', link: '/zh/guide/monitor' },
-          { text: '事件与 Webhook', link: '/zh/guide/webhook' },
+          { text: '媒体事件与下载巡检', link: '/zh/guide/webhook' },
           { text: '外部服务集成', link: '/zh/guide/integrations' },
           { text: '用户与权限', link: '/zh/guide/user-management' },
           { text: '外部反向代理', link: '/zh/guide/reverse-proxy' }
