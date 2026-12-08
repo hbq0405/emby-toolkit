@@ -24,6 +24,9 @@ services:
       OSM_CONFIG_DIR: /config
       # 首次部署媒体端口；已有后台配置优先，host 模式无端口映射。
       OSM_MEDIA_PORT: "${OSM_MEDIA_PORT:-8097}"
+      # 仅在首次部署且库内尚无管理员时生效；密码留空则自动生成随机初始密码并输出到容器日志。
+      OSM_ADMIN_USERNAME: admin
+      OSM_ADMIN_PASSWORD: ""
       PUID: 0
       PGID: 0
       UMASK: "022"
@@ -67,7 +70,7 @@ volumes:
   postgres_data:
 ```
 
-数据库密码在两个服务中必须一致。`PUID`/`PGID` 改为拥有配置和媒体目录读写权限的用户与用户组（镜像未指定时默认 `10001:10001`）。也支持直接通过 `DATABASE_URL` 连接既有 PostgreSQL。
+数据库密码在两个服务中必须一致。`PUID`/`PGID` 改为拥有配置和媒体目录读写权限的用户与用户组（镜像未指定时默认 `10001:10001`）。`OSM_ADMIN_USERNAME`（默认 `admin`）与 `OSM_ADMIN_PASSWORD` 仅在首次部署且库内尚无管理员账号时生效；`OSM_ADMIN_PASSWORD` 留空时首次启动会生成随机初始密码并写入容器日志，已有管理员账号不会被覆盖。也支持直接通过 `DATABASE_URL` 连接既有 PostgreSQL。
 
 此示例可直接拉取公开镜像部署，不需要访问新版私有源码仓库。
 
@@ -99,7 +102,7 @@ docker compose ps
 docker compose logs --tail=100 osm
 ```
 
-打开 `http://服务器IP:8097/web/`，登录后通过管理入口或 `/profile` 进入后台。公开健康检查为 `http://服务器IP:8097/api/health`。
+打开 `http://服务器IP:8097/web/`，登录后通过管理入口或 `/profile` 进入后台。全新部署如将 `OSM_ADMIN_PASSWORD` 留空，可在 `docker compose logs osm` 中查看首次启动输出的随机初始密码。公开健康检查为 `http://服务器IP:8097/api/health`。
 
 容器内部健康检查访问 `127.0.0.1:5257`，这是内部兼容与自更新 API 上游，不代表还要对外映射 `5257` 端口。
 
