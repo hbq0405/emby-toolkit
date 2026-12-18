@@ -37,6 +37,7 @@ export const categories = [
     ['媒体事件与下载巡检', 'webhook', '媒体事件 Webhook 下载 巡检 MP 下线'],
     ['外部服务集成', 'integrations', 'Telegram TG Bot re0 TMDb AI Trakt'],
     ['用户与权限', 'user-management', '邀请 模板 账号 个人 偏好 管理员模板 Trakt'],
+    ['网络穿透与 Cloudflare 令牌', 'network-traversal', 'CF API Token STUN 证书 HTTPS 域名 重定向 下载器 打洞'],
     ['外部反向代理', 'reverse-proxy', 'Nginx HTTPS 域名 公网']
   ] }
 ]

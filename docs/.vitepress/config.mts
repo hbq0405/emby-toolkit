@@ -70,6 +70,7 @@ export default defineConfig({
           { text: '媒体事件与下载巡检', link: '/zh/guide/webhook' },
           { text: '外部服务集成', link: '/zh/guide/integrations' },
           { text: '用户与权限', link: '/zh/guide/user-management' },
+          { text: '网络穿透与 Cloudflare 令牌', link: '/zh/guide/network-traversal' },
           { text: '外部反向代理', link: '/zh/guide/reverse-proxy' }
         ] },
         { text: '需要帮助？', items: [{ text: '常见问题与故障排查', link: '/zh/faq/troubleshooting' }] }

@@ -5,6 +5,8 @@ description: 配置 PT 站点、CookieCloud、RSS、下载器、115 与本地入
 
 # 内置 PT 资源
 
+需要为启用的下载器自动映射 BT 端口时，请看[下载器自动打洞](./network-traversal#downloaders)。
+
 OSM 自带 PT 引擎，负责站点搜索、RSS 匹配、下载推送、下载巡检和整理入库。进入 **资源中心 → PT 资源**，以管理员身份配置。
 
 ::: tip 从旧版升级
