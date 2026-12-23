@@ -1,5 +1,5 @@
 ---
-description: 在 OSM 中开启内置弹幕平台或自定义弹弹兼容 API，在 Web 和 TV 中调整弹幕显示。
+description: 在 OSM 中开启内置弹幕平台或自定义弹弹兼容 API，在 Web、iOS / iPadOS 和 TV 中调整弹幕显示。
 ---
 
 # 弹幕
@@ -13,7 +13,7 @@ description: 在 OSM 中开启内置弹幕平台或自定义弹弹兼容 API，�
 1. 打开 **启用弹幕服务**。
 2. 选择 **内置弹幕** 或 **自定义 API**。
 3. 完成对应配置并点击 **保存弹幕配置**。
-4. 回到官方 Web/TV 播放器，打开弹幕。
+4. 回到官方 Web / iOS / TV 播放器，打开弹幕。
 
 ## 两种来源
 
@@ -26,7 +26,7 @@ description: 在 OSM 中开启内置弹幕平台或自定义弹弹兼容 API，�
 
 ## 播放器里怎么调
 
-Web/TV 播放器中打开 **弹幕**，按客户端提供的选项调整开关、行数、字号、不透明度和速度。后台服务开关决定能否获取；播放器开关决定当前是否显示，两者都要检查。
+Web / iOS / TV 播放器中打开 **弹幕**，按客户端提供的选项调整开关、行数、字号、不透明度和速度。后台服务开关决定能否获取；播放器开关决定当前是否显示，两者都要检查。
 
 ## 显示“加载中”或“未找到”
 
@@ -36,4 +36,4 @@ Web/TV 播放器中打开 **弹幕**，按客户端提供的选项调整开关�
 
 弹幕失败或没有匹配结果不影响视频播放。关闭服务会取消获取并释放相关连接与缓存。
 
-相关：[网页客户端](/zh/guide/web-client) · [Android TV 客户端](/zh/guide/tv-client) · [元数据纠错](/zh/guide/organize-records)。
+相关：[网页客户端](/zh/guide/web-client) · [iOS / iPadOS 客户端](/zh/guide/ios-client) · [Android TV 客户端](/zh/guide/tv-client) · [元数据纠错](/zh/guide/organize-records)。

@@ -2,6 +2,10 @@
 
 推荐 Docker Compose。下面的示例包含 OneStop Media（OSM）和 PostgreSQL，只对外发布默认媒体端口；所有示例密码均需自行替换。
 
+::: tip 全功能永久免费 · 开箱即用
+OSM 公开镜像直接提供全部软件功能，永久免费使用，无 Plus/Pro 捐赠门槛或授权卡密限制，拉取镜像启动即可开始使用。
+:::
+
 ## Compose 示例
 
 保存为 `compose.yml`：

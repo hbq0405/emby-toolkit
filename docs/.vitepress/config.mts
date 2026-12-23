@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'OSM 文档',
-  description: 'OneStop Media（OSM）· 从收片到观影，一站式家庭影院。',
+  description: 'OneStop Media（OSM）· 软件全功能永久免费的一站式家庭影院，从收片到观影一步到位。',
   lang: 'zh-CN',
   base: '/emby-toolkit/',
   appearance: 'dark',
@@ -40,6 +40,7 @@ export default defineConfig({
         ] },
         { text: '02 · 观看与聆听', items: [
           { text: '网页客户端', link: '/zh/guide/web-client' },
+          { text: 'iOS / iPadOS 客户端', link: '/zh/guide/ios-client' },
           { text: 'Android TV 客户端', link: '/zh/guide/tv-client' },
           { text: '音乐库、歌单与 MV', link: '/zh/guide/music' },
           { text: '内网缓存与转码', link: '/zh/guide/playback-cache' },
@@ -76,7 +77,7 @@ export default defineConfig({
         { text: '需要帮助？', items: [{ text: '常见问题与故障排查', link: '/zh/faq/troubleshooting' }] }
       ]
     },
-    footer: { message: 'OneStop Media（OSM）· 从收片到观影，一站式家庭影院', copyright: '© 2026 OneStop Media · 用户文档' },
+    footer: { message: 'OneStop Media（OSM）· 软件全功能永久免费 · 一站式家庭影院', copyright: '© 2026 OneStop Media · 用户文档' },
     search: {
       provider: 'local',
       options: { translations: {

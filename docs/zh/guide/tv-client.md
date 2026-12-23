@@ -45,7 +45,7 @@ OSM 原生兼容 **ETKN TV** Android TV 客户端，面向遥控器与大屏使�
 
 - 弹幕先由管理员在增强功能开启，再在播放器调整显示。
 - 文本字幕翻译需要服务器 AI 配置和可用文本轨道。
-- 影视探索、季度订阅和资源获取受实例权益与用户权限控制。
+- 影视探索、季度订阅和资源获取按管理员分配的用户权限模板控制。
 - “我的订阅 / 追更入库通知”默认关闭，开启后只跟踪有个人归属的近期订阅入库；系统通知也受电视权限与后台调度影响。
 
 ## 多用户与更新
@@ -54,4 +54,4 @@ OSM 原生兼容 **ETKN TV** Android TV 客户端，面向遥控器与大屏使�
 
 设置中检查更新，客户端会校验包名、版本、文件哈希与安装签名，再交给系统确认安装。APK 下载与系统安装完成是两步；电视仍需允许对应安装操作。
 
-相关：[字幕与翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [Trakt 同步与推荐](/zh/guide/trakt) · [故障排查](/zh/faq/troubleshooting)。
+相关：[iOS / iPadOS 客户端](/zh/guide/ios-client) · [字幕与翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [Trakt 同步与推荐](/zh/guide/trakt) · [故障排查](/zh/faq/troubleshooting)。

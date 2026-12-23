@@ -10,7 +10,7 @@
 
 - 网页客户端：`https://你的域名/web/`。
 - 管理与个人中心：`https://你的域名/profile`。
-- TV/兼容客户端：填写 `https://你的域名`。
+- iOS / iPadOS、TV 与兼容客户端：填写 `https://你的域名`（[iOS / iPadOS 客户端](/zh/guide/ios-client) 还支持搭配网络穿透时的 Cloudflare 动态端口自动跟踪）。
 
 `5257` 仅作为容器内回环 API 上游，不再作为外部代理目标。已有保存端口不一定是 `8097`，以当前配置为准。
 

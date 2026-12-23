@@ -20,7 +20,7 @@ description: 在网页中浏览、搜索、续播和管理 OSM 媒体，支持�
 | 媒体库 | 按库浏览、排序、缺图筛选，或进入类型、平台、出品公司和文件夹浏览 |
 | 搜索 | 查电影、剧集、人物、音乐或 MV；也可用拼音首字母查找已建立索引的内容 |
 | 收藏 | 找到当前账号收藏的影视内容 |
-| 影视探索 | 查看可发现的影视并搜索资源；需要对应实例权益与用户权限 |
+| 影视探索 | 查看可发现的影视并搜索资源；按用户权限模板控制可见性 |
 
 电影或剧集详情可以查看简介、双评分、演职员、版本与相关内容。人物可进入介绍与参演作品；平台、制作公司名称可进入对应片单。具体项目是否显示取决于元数据是否齐全。
 
@@ -51,4 +51,4 @@ description: 在网页中浏览、搜索、续播和管理 OSM 媒体，支持�
 
 先确认同一影片在另一设备上的表现，再检查实际播放来源、缓存与转码状态。浏览器对 HEVC、DTS、TrueHD、HDR 和图形字幕的支持不同，不能只凭文件扩展名判断兼容性。按 [播放故障排查](/zh/faq/troubleshooting#播放失败或持续缓冲) 继续检查。
 
-接下来：[字幕与 AI 翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [Trakt 同步与推荐](/zh/guide/trakt) · [Android TV 客户端](/zh/guide/tv-client)
+接下来：[字幕与 AI 翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [Trakt 同步与推荐](/zh/guide/trakt) · [iOS / iPadOS 客户端](/zh/guide/ios-client) · [Android TV 客户端](/zh/guide/tv-client)

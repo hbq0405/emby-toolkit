@@ -4,6 +4,7 @@
   --vp-c-brand-soft: rgba(112, 113, 194, .12);
   --vp-c-bg: #faf9f6; --vp-c-bg-alt: #f1f0ed; --vp-c-bg-soft: #f1f0ed;
   --wiki-panel: #fffefa; --wiki-muted: #65646d; --wiki-border: #e2e1e8; --wiki-accent: #6566b2;
+  --wiki-free-text: #1c6b50; --wiki-free-bg: rgba(28, 107, 80, .08); --wiki-free-border: rgba(28, 107, 80, .28); --wiki-free-badge-bg: #1c6b50; --wiki-free-badge-text: #fff;
 }
 .dark {
   --vp-c-brand-1: #b6b7f2; --vp-c-brand-2: #cbcaff; --vp-c-brand-3: #9698de;
@@ -11,6 +12,7 @@
   --vp-c-bg: #101116; --vp-c-bg-alt: #14151d; --vp-c-bg-soft: #191b24;
   --vp-c-text-1: #efeff5; --vp-c-text-2: #b3b4c2;
   --wiki-panel: #171820; --wiki-muted: #a6a8ba; --wiki-border: #2a2c39; --wiki-accent: #b7b8f5;
+  --wiki-free-text: #95cfb8; --wiki-free-bg: rgba(89, 156, 129, .14); --wiki-free-border: rgba(149, 207, 184, .32); --wiki-free-badge-bg: #95cfb8; --wiki-free-badge-text: #0f221b;
 }
 .VPNavBarTitle .title { font-size: 20px; letter-spacing: 1px; }
 .VPNavBarTitle .logo { height: 34px; }
@@ -31,7 +33,9 @@
 .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; color: var(--wiki-accent); line-height: 1.7; }
 .status-dot { display: inline-block; width: 6px; height: 6px; background: var(--wiki-accent); border-radius: 50%; margin-right: 9px; vertical-align: middle; }
 .home-hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; padding: 92px 0 86px; }
-.hero-copy h1 { font-family: 'Songti SC', 'Noto Serif SC', 'SimSun', serif; font-size: clamp(40px, 4.2vw, 59px); line-height: 1.38; font-weight: 500; letter-spacing: -2px; margin: 24px 0; }
+.hero-free-pill { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; padding: 6px 13px 6px 8px; border: 1px solid var(--wiki-free-border); border-radius: 999px; background: var(--wiki-free-bg); color: var(--wiki-free-text); font-size: 12px; font-weight: 600; line-height: 1.5; max-width: 100%; }
+.free-pill-badge { display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 999px; background: var(--wiki-free-badge-bg); color: var(--wiki-free-badge-text); font-size: 11px; font-weight: 700; letter-spacing: .4px; flex-shrink: 0; }
+.hero-copy h1 { font-family: 'Songti SC', 'Noto Serif SC', 'SimSun', serif; font-size: clamp(40px, 4.2vw, 59px); line-height: 1.38; font-weight: 500; letter-spacing: -2px; margin: 20px 0 22px; }
 .hero-copy h1 em { color: var(--wiki-accent); font-style: normal; }
 .hero-description { font-size: 16px; line-height: 1.95; color: var(--wiki-muted); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 19px; }
@@ -62,6 +66,15 @@
 .scene-note strong { font-size: 11px; font-weight: 500; }
 .scene-note small { font-size: 9px; color: var(--wiki-muted); }
 .note-spark { margin-left: auto; color: var(--wiki-accent); font-size: 24px; }
+.home-free-banner { margin: 8px 0 42px; padding: 26px 28px; border: 1px solid var(--wiki-free-border); border-radius: 16px; background: linear-gradient(135deg, var(--wiki-free-bg), var(--wiki-panel) 55%); }
+.free-banner-head { margin-bottom: 18px; }
+.free-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; color: var(--wiki-free-text); line-height: 1.6; }
+.free-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--wiki-free-text); flex-shrink: 0; }
+.free-banner-head h2 { font-size: 21px; line-height: 1.45; font-weight: 600; margin-top: 6px; letter-spacing: -.3px; }
+.free-banner-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.free-banner-item { padding: 15px 16px; border: 1px solid var(--wiki-border); border-radius: 11px; background: var(--wiki-panel); }
+.free-banner-item strong { display: block; font-size: 14px; font-weight: 600; color: var(--vp-c-text-1); margin-bottom: 6px; }
+.free-banner-item p { font-size: 12px; line-height: 1.85; color: var(--wiki-muted); }
 .home-section { padding: 58px 0; }
 .section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 28px; }
 .section-heading h2, .flow-section h2, .home-help h2 { font-size: 28px; line-height: 1.5; letter-spacing: -.6px; margin-top: 10px; font-weight: 600; }
@@ -126,6 +139,7 @@
   .library-scene { padding: 20px; }
   .scene-title { font-size: 23px; }
   .scene-note { margin-right: -28px; margin-left: 0; }
+  .free-banner-grid { grid-template-columns: 1fr; }
   .journey-grid, .hub-journeys { grid-template-columns: repeat(2, 1fr); }
   .highlight-grid { grid-template-columns: repeat(2, 1fr); }
   .hub-directory { grid-template-columns: repeat(2, 1fr); }
@@ -133,6 +147,9 @@
 @media (max-width: 639px) {
   .wiki-home { padding: 0 22px; }
   .home-hero { grid-template-columns: 1fr; gap: 44px; padding: 45px 0 62px; }
+  .hero-free-pill { border-radius: 12px; font-size: 11px; padding: 7px 11px; }
+  .home-free-banner { margin: 4px 0 28px; padding: 20px 18px; }
+  .free-banner-head h2 { font-size: 18px; }
   .hero-copy h1 { font-size: 41px; letter-spacing: -1.8px; }
   .hero-description { font-size: 14px; }
   .hero-footnote { font-size: 10px; }

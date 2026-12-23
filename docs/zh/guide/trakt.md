@@ -24,7 +24,7 @@ OSM 已内置公共 Trakt 应用标识（Client ID）与共享 OAuth 中转回�
 
 ## 2. 播放自动同步（Scrobble）
 
-绑定成功后，使用网页客户端、Android TV 客户端或兼容 Emby/Jellyfin 协议的客户端正常观看电影与剧集时，OSM 会在后台异步向 Trakt 上报播放状态：
+绑定成功后，使用网页客户端、[iOS / iPadOS 客户端](/zh/guide/ios-client)、Android TV 客户端或兼容 Emby/Jellyfin 协议的客户端正常观看电影与剧集时，OSM 会在后台异步向 Trakt 上报播放状态：
 
 | 本地行为 | Trakt 同步行为 |
 | --- | --- |

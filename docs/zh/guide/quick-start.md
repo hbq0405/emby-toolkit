@@ -2,6 +2,10 @@
 
 先让第一部影片可以播放，再逐步开启订阅、Trakt、洗版和自动化。本页按 2026 年 12 月的统一入口说明，适用于 OneStop Media（OSM）。
 
+::: tip 软件全功能永久免费
+OneStop Media（OSM）软件一站式全功能永久免费使用，无 Plus/Pro 捐赠门槛、无授权卡密限制，部署完成即可开箱体验全部核心能力。
+:::
+
 ## 1. 准备并启动（或从 ETKN 升级）
 
 准备 Docker / Docker Compose、可持久化的配置与媒体目录。默认部署带 PostgreSQL，不需要另装 Emby。
@@ -48,6 +52,7 @@ docker compose logs --tail=100 osm
 
 ## 5. 按需继续
 
+- 手机与平板观看：[安装 iOS / iPadOS 客户端（当前需自签安装）](/zh/guide/ios-client)。
 - 电视观看：[安装 Android TV 客户端](/zh/guide/tv-client)。
 - 观看记录联通：[配置 Trakt 同步与推荐](/zh/guide/trakt)。
 - 下载与追更：[共享资源中心](/zh/guide/shared-resource)、[订阅中心](/zh/guide/subscribe-assistant)。
