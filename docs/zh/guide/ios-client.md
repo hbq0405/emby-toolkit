@@ -15,7 +15,7 @@ OSM iOS / iPadOS 客户端**尚未上架 App Store**，目前官方发布的是*
 ## 系统要求
 
 - **设备与系统**：运行 **iOS / iPadOS 17.4 及以上** 的 iPhone 或 iPad。
-- **服务端**：可正常访问的 OSM 媒体服务器（支持局域网 HTTP、公网 HTTPS，以及 OSM [网络穿透与 Cloudflare 动态端口](/zh/guide/network-traversal)）。
+- **服务端**：可正常访问的 OSM 媒体服务器（支持局域网 HTTP 与公网 HTTPS 地址）。
 
 ## 获取安装包与自签安装
 
@@ -55,7 +55,6 @@ OSM iOS / iPadOS 客户端**尚未上架 App Store**，目前官方发布的是*
 
 连接与安全特性：
 
-- **Cloudflare 动态端口自动跟踪**：搭配 [网络穿透与 Cloudflare 令牌](/zh/guide/network-traversal) 使用时，直接填写入口域名即可。公网直连端口发生变化后，客户端会自动跟踪并刷新 API、图片与事件流连接，无需手动修改端口。
 - **清晰的会话持久化策略**：
   - **保持登录**（默认开启）：仅在系统 Keychain 中加密保存访问令牌（Access Token），**默认不保存原密码**；关闭后为临时会话，重启应用不恢复。
   - **记住密码**（默认关闭）：仅在手动开启后将密码加密存入本机 Keychain，便于令牌失效后快捷重登。
@@ -109,4 +108,4 @@ OSM iOS / iPadOS 客户端**尚未上架 App Store**，目前官方发布的是*
 
 先确认手机/平板与 OSM 处于同一局域网，检查系统 **设置 → OSM → 本地网络** 权限是否已允许，并核对服务器地址与端口（新部署默认 `8097`）；如使用内网 HTTP 地址，确认登录页已关闭 HTTPS 开关。
 
-相关：[网页客户端](/zh/guide/web-client) · [Android TV 客户端](/zh/guide/tv-client) · [字幕与 AI 翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [网络穿透与 Cloudflare 令牌](/zh/guide/network-traversal) · [故障排查](/zh/faq/troubleshooting)。
+相关：[网页客户端](/zh/guide/web-client) · [Android TV 客户端](/zh/guide/tv-client) · [字幕与 AI 翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [故障排查](/zh/faq/troubleshooting)。

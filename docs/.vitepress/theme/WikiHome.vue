@@ -23,7 +23,7 @@ const highlights = [
           <a class="wiki-button primary" :href="withBase(guideLink('quick-start'))">免费开始使用 <span aria-hidden="true">↗</span></a>
           <a class="wiki-button" :href="withBase('/zh/guide/')">浏览全部教程 <span aria-hidden="true">→</span></a>
         </div>
-        <p class="hero-footnote">全功能永久免费 <span>·</span> 无捐赠与卡密门槛 <span>·</span> Go 高性能后端 <span>·</span> 网页 / iOS / TV 全端覆盖 <span>·</span> Trakt 同步</p>
+        <p class="hero-footnote">全功能永久免费 <span>·</span> 一键网络穿透（CF 307 重定向） <span>·</span> 无捐赠与卡密门槛 <span>·</span> 网页 / iOS / TV 全端覆盖 <span>·</span> Trakt 同步</p>
       </div>
       <div class="library-scene" role="img" aria-label="流程示意：资源经过订阅和整理，进入 OSM 媒体库，再通过网页或电视播放">
         <div class="scene-topline"><span><span class="status-dot" />OSM / 你的私人影院</span><span class="scene-badge">流程示意</span></div>
@@ -45,7 +45,7 @@ const highlights = [
       <div class="free-banner-grid">
         <div class="free-banner-item">
           <strong>0 门槛全功能开放</strong>
-          <p>内置媒体服务、网页 / iOS / TV 多端播放、内置 PT、Trakt 同步、AI 字幕翻译、弹幕、音乐与 MV、虚拟媒体库与个人推荐全部免费使用。</p>
+          <p>内置媒体服务、网页 / iOS / TV 多端播放、一键网络穿透（CF 307 重定向）、内置 PT、Trakt 同步、AI 字幕翻译、弹幕与音乐 MV 全部免费使用。</p>
         </div>
         <div class="free-banner-item">
           <strong>无 Plus/Pro 与卡密限制</strong>
@@ -65,6 +65,14 @@ const highlights = [
     </section>
     <section class="home-section" aria-labelledby="features-title">
       <div class="section-heading"><div><p class="eyebrow">不止整理，也为了好好观看</p><h2 id="features-title">这些功能，现在都有教程了。</h2></div><a class="text-link" :href="withBase('/zh/introduction/features.html')">查看完整功能一览 ↗</a></div>
+      <a class="highlight-featured" :href="withBase(guideLink('network-traversal'))">
+        <div class="featured-copy">
+          <p class="featured-badge"><span class="status-dot" />明星亮点 · NETWORK TRAVERSAL · 无 IPv4 公网刚需</p>
+          <h3>一键部署 Cloudflare 307 重定向，没有 IPv4 公网也能丝滑外网直连。</h3>
+          <p>OSM 内置网络穿透引擎，无需额外部署 Lucky 或手写复杂脚本。配置路由器与 Cloudflare API 令牌即可一键开通固定外网域名、自动申请并续期 HTTPS 证书、实时同步动态端口，同时支持企微固定回调与多下载器自动打洞——出门在外用同一域名直连家中片库，老用户一致好评。</p>
+        </div>
+        <span class="wiki-button primary featured-cta">一键配置网络穿透 <span aria-hidden="true">↗</span></span>
+      </a>
       <div class="highlight-grid">
         <a v-for="item in highlights" :key="item[0]" class="highlight-card" :href="withBase(guideLink(item[3]))"><span class="eyebrow">{{ item[0] }}</span><h3>{{ item[1] }}</h3><p>{{ item[2] }}</p><span class="highlight-arrow" aria-hidden="true">↗</span></a>
       </div>

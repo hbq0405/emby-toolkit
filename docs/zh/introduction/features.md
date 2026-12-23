@@ -36,6 +36,7 @@ OneStop Media（OSM）软件全部核心能力均**永久免费开放**，无 Pl
 
 ## 媒体库与维护
 
+- [网络穿透与 Cloudflare 令牌](/zh/guide/network-traversal)：**无 IPv4 公网刚需**，一键部署 Cloudflare 307 重定向与自动 HTTPS 证书续期，固定域名外网直连，同时支持企微固定回调与多下载器自动打洞。
 - [媒体库管理](/zh/guide/media-management)：榜单、规则、个人推荐和指定路径；分组、封面、分面/文件夹浏览、缺图筛选、预览缩略图（BIF）、元数据与图片编辑。
 - [增强功能](/zh/guide/enhancements)：封面、监控上传、自动打标、去重、弹幕和分享入库。
 - [任务中心](/zh/guide/scheduler)：当前/历史任务、自动任务链、CRON、重试、Trakt 推荐任务与只读智能排查。

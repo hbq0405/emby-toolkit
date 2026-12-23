@@ -22,6 +22,7 @@ OSM 由 ETKN（ETKvNext）完整演进而来，沿用成熟的 Vue 前端与 Pos
 
 ## 按需启用
 
+- [网络穿透（一键 CF 307 重定向）](/zh/guide/network-traversal)：无 IPv4 公网用户的刚需功能，一键部署 Cloudflare 307 重定向与自动 HTTPS 证书续期，外出用固定域名直连家中片库，同时支持企微固定回调与多下载器自动打洞。
 - [内置 PT](/zh/guide/pt)：站点搜索、CookieCloud、RSS、下载器、本地/115 入库与自动辅种。
 - 免自建应用的 Trakt 一键绑定、播放自动同步、双向全量历史与推荐导入。
 - 内网自动缓存与官方客户端转码（内置 FFmpeg 9.1 与硬件加速支持）。

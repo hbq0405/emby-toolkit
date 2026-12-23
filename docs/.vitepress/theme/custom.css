@@ -88,6 +88,13 @@
 .journey-card h3, .journey-card h2 { font-size: 16px; font-weight: 600; margin: 0 0 10px; line-height: 1.5; }
 .journey-card p { font-size: 12px; color: var(--wiki-muted); line-height: 1.9; margin-bottom: 24px; }
 .card-link { color: var(--wiki-accent); font-size: 11px; display: flex; justify-content: space-between; margin-top: auto; }
+.highlight-featured { display: flex; justify-content: space-between; align-items: center; gap: 28px; margin-bottom: 16px; padding: 28px 30px; border: 1px solid var(--wiki-accent); border-radius: 15px; background: linear-gradient(135deg, var(--vp-c-brand-soft), var(--wiki-panel) 60%); transition: border-color .2s, transform .2s; }
+.highlight-featured:hover { transform: translateY(-3px); }
+.featured-copy { min-width: 0; }
+.featured-badge { display: inline-flex; flex-wrap: wrap; align-items: center; font-size: 11px; font-weight: 700; letter-spacing: 1.1px; color: var(--wiki-accent); line-height: 1.6; }
+.highlight-featured h3 { font-size: 21px; font-weight: 600; line-height: 1.48; margin: 10px 0 10px; letter-spacing: -.3px; color: var(--vp-c-text-1); }
+.highlight-featured p { font-size: 13px; line-height: 1.9; color: var(--wiki-muted); max-width: 72ch; }
+.featured-cta { flex-shrink: 0; }
 .highlight-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
 .highlight-card { position: relative; padding: 28px; border: 1px solid var(--wiki-border); border-radius: 13px; min-height: 210px; transition: border-color .2s, transform .2s; }
 .highlight-card h3 { font-size: 18px; font-weight: 550; margin: 21px 0 12px; line-height: 1.6; }
@@ -140,6 +147,7 @@
   .scene-title { font-size: 23px; }
   .scene-note { margin-right: -28px; margin-left: 0; }
   .free-banner-grid { grid-template-columns: 1fr; }
+  .highlight-featured { flex-direction: column; align-items: flex-start; gap: 18px; padding: 24px 22px; }
   .journey-grid, .hub-journeys { grid-template-columns: repeat(2, 1fr); }
   .highlight-grid { grid-template-columns: repeat(2, 1fr); }
   .hub-directory { grid-template-columns: repeat(2, 1fr); }
@@ -167,6 +175,8 @@
   .journey-card .card-number { margin-bottom: 13px; }
   .journey-card p { margin-bottom: 17px; }
   .highlight-card { min-height: auto; padding: 25px; }
+  .highlight-featured { padding: 22px 18px; }
+  .highlight-featured h3 { font-size: 18px; }
   .highlight-card h3 { margin-top: 16px; }
   .flow-section { grid-template-columns: 1fr; gap: 30px; }
   .home-help { display: block; padding: 25px; margin-bottom: 40px; }
