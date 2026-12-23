@@ -5,11 +5,12 @@ export const categories = [
     ['首次配置', 'first-run', '登录 管理员 115 TMDb 授权 恢复'],
     ['配置项总览', 'config', '基础设置 网络 AI 数据源 Trakt']
   ] },
-  { title: '观看与聆听', note: '网页、苹果、电视、音乐与同步', items: [
+  { title: '观看与聆听', note: '网页、苹果、电视、音乐、照片与同步', items: [
     ['网页客户端', 'web-client', 'Web 浏览器 海报墙 搜索 收藏 文件夹 连播 旋转 画质 音轨'],
     ['iOS / iPadOS 客户端（需自签）', 'ios-client', 'iOS iPadOS iPhone iPad 苹果 自签 IPA Sideloadly AltStore SideStore TrollStore 原生 硬解 蓝光 ISO ASS PGS 弹幕 画中画 AirPlay'],
     ['Android TV 客户端', 'tv-client', 'ETKN TV 安卓 电视 Android 遥控器 APK 原盘 ISO BDMV'],
     ['音乐库、歌单与 MV', 'music', '专辑 歌手 歌曲 MV 音乐原声 频谱 歌词 语种 网易云 文件夹 随机 循环'],
+    ['照片库与 AI 整理', 'photos', '照片 相册 人脸识别 人物 地理定位 地点 语义搜索 CLIP 幻灯片 美化 调色 AI 修复 超分 老照片 去重 手机同步'],
     ['内网缓存与转码', 'playback-cache', '卡顿 QSV 硬件 HDR 缓冲 磁盘 FFmpeg'],
     ['字幕与 AI 翻译', 'subtitles', '中文 简体 繁体 双语 外挂 PGS ASS'],
     ['弹幕', 'danmaku', '御坂 自定义 API 弹弹 B站'],

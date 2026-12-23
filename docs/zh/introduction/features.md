@@ -14,6 +14,7 @@ OneStop Media（OSM）软件全部核心能力均**永久免费开放**，无 Pl
 | iOS / iPadOS | 原生 SwiftUI 双端自适应，硬解 HDR/杜比视界、蓝光 ISO、ASS/PGS 字幕、AI 实时翻译、弹幕、画中画、音乐与多账号隔离（当前需自签安装） | [iOS / iPadOS 客户端](/zh/guide/ios-client) |
 | Android TV | 遥控器浏览、多用户、分集、原盘相关播放、收藏、进度同步与更新 | [Android TV 客户端](/zh/guide/tv-client) |
 | 音乐与 MV | 推荐、专辑、歌手、歌曲、MV 原声同步、实时频谱、网易云刮削、语种筛选与个人歌单 | [音乐库、歌单与 MV](/zh/guide/music) |
+| 照片库与 AI | 人脸识别聚类、离线地理定位与位置补全、中文语义搜索、幻灯片实时美化（配乐）与 WebGPU AI 修复 | [照片库与 AI 整理](/zh/guide/photos) |
 | Trakt 同步与推荐 | 免自建应用绑定、播放自动 Scrobble、手动双向全量历史、推荐导入待订阅 | [Trakt 同步与推荐](/zh/guide/trakt) |
 | 内网缓存 | 边下载边播放、断点保留、容量回收与有条件的下一集预取 | [缓存与转码](/zh/guide/playback-cache) |
 | 官方客户端转码 | 按格式与画质需要适配，设置默认质量、帧率和色调映射 | [缓存与转码](/zh/guide/playback-cache) |

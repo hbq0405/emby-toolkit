@@ -43,6 +43,7 @@ export default defineConfig({
           { text: 'iOS / iPadOS 客户端', link: '/zh/guide/ios-client' },
           { text: 'Android TV 客户端', link: '/zh/guide/tv-client' },
           { text: '音乐库、歌单与 MV', link: '/zh/guide/music' },
+          { text: '照片库与 AI 整理', link: '/zh/guide/photos' },
           { text: '内网缓存与转码', link: '/zh/guide/playback-cache' },
           { text: '字幕与 AI 翻译', link: '/zh/guide/subtitles' },
           { text: '弹幕', link: '/zh/guide/danmaku' },

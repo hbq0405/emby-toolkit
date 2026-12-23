@@ -51,4 +51,4 @@ description: 在网页中浏览、搜索、续播和管理 OSM 媒体，支持�
 
 先确认同一影片在另一设备上的表现，再检查实际播放来源、缓存与转码状态。浏览器对 HEVC、DTS、TrueHD、HDR 和图形字幕的支持不同，不能只凭文件扩展名判断兼容性。按 [播放故障排查](/zh/faq/troubleshooting#播放失败或持续缓冲) 继续检查。
 
-接下来：[字幕与 AI 翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [Trakt 同步与推荐](/zh/guide/trakt) · [iOS / iPadOS 客户端](/zh/guide/ios-client) · [Android TV 客户端](/zh/guide/tv-client)
+接下来：[字幕与 AI 翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [照片库与 AI 整理](/zh/guide/photos) · [Trakt 同步与推荐](/zh/guide/trakt) · [iOS / iPadOS 客户端](/zh/guide/ios-client) · [Android TV 客户端](/zh/guide/tv-client)
